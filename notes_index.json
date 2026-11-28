@@ -1,20 +1,55 @@
 {
-  "generated": "2026-11-29T01:13:28",
+  "generated": "2026-11-29T04:00:02",
   "vault": "Med",
-  "count": 1830,
+  "count": 1831,
   "notes": [
     {
-      "title": "2026-11-29 弁蓋部とは",
-      "path": "ChatGPT/2026-11-29 弁蓋部とは.md",
-      "folder": "ChatGPT",
-      "modified": "2026-11-29T01:03:33",
+      "title": "胆嚢ポリープ_sdi",
+      "path": "2.Disease/ΩDisease_info/胆嚢ポリープ_sdi.md",
+      "folder": "2.Disease",
+      "modified": "2026-11-29T02:55:55",
       "tags": []
     },
     {
       "title": "2026-08-13",
       "path": "4.Daily/Daily_DB/2026-08-13.md",
       "folder": "4.Daily",
-      "modified": "2026-11-29T00:53:58",
+      "modified": "2026-11-29T02:51:42",
+      "tags": []
+    },
+    {
+      "title": "脳梗塞の経時的変化・経過",
+      "path": "ModInfo/脳梗塞の経時的変化・経過.md",
+      "folder": "ModInfo",
+      "modified": "2026-11-29T02:27:18",
+      "tags": []
+    },
+    {
+      "title": "2026-11-29 神経ベーチェット病（Neuro-Behçet disease：NBD） a1359b6a",
+      "path": "ChatGPT/2026-11-29 神経ベーチェット病（Neuro-Behçet disease：NBD） a1359b6a.md",
+      "folder": "ChatGPT",
+      "modified": "2026-11-29T02:24:21",
+      "tags": []
+    },
+    {
+      "title": "2.頸部 app＆temp",
+      "path": "3.Reading/2.Speciality/2.頸部 app＆temp.md",
+      "folder": "3.Reading",
+      "modified": "2026-11-29T02:20:39",
+      "tags": []
+    },
+    {
+      "title": "後頭リンパ節",
+      "path": "1.Anatomy/Ω_Anatomy_info/後頭リンパ節.md",
+      "folder": "1.Anatomy",
+      "modified": "2026-11-29T01:53:12",
+      "tags": []
+    },
+    {
+      "title": "2026-11-29 弁蓋部とは",
+      "path": "ChatGPT/2026-11-29 弁蓋部とは.md",
+      "folder": "ChatGPT",
+      "modified": "2026-11-29T01:34:16",
       "tags": []
     },
     {
@@ -36,13 +71,6 @@
       "path": "ChatGPT/2026-11-28 1. 前分水嶺とは a3d6b1fe.md",
       "folder": "ChatGPT",
       "modified": "2026-11-28T17:41:01",
-      "tags": []
-    },
-    {
-      "title": "2.頸部 app＆temp",
-      "path": "3.Reading/2.Speciality/2.頸部 app＆temp.md",
-      "folder": "3.Reading",
-      "modified": "2026-11-28T17:36:53",
       "tags": []
     },
     {
@@ -8144,13 +8172,6 @@
       "tags": []
     },
     {
-      "title": "Case",
-      "path": "Template/Case.md",
-      "folder": "Template",
-      "modified": "2025-08-03T14:20:15",
-      "tags": []
-    },
-    {
       "title": "肝エコー（右）",
       "path": "Technics/US/肝エコー（右）.md",
       "folder": "Technics",
@@ -8764,13 +8785,6 @@
       "path": "ModInfo/過誤腫 hamartoma.md",
       "folder": "ModInfo",
       "modified": "2025-05-26T22:19:49",
-      "tags": []
-    },
-    {
-      "title": "脳梗塞の経時的変化・経過",
-      "path": "ModInfo/脳梗塞の経時的変化・経過.md",
-      "folder": "ModInfo",
-      "modified": "2025-05-24T16:06:57",
       "tags": []
     },
     {
@@ -9527,13 +9541,6 @@
       "path": "ModInfo/Aline穿刺.md",
       "folder": "ModInfo",
       "modified": "2025-03-05T11:24:57",
-      "tags": []
-    },
-    {
-      "title": "Technic",
-      "path": "Template/Technic.md",
-      "folder": "Template",
-      "modified": "2025-03-05T11:24:42",
       "tags": []
     },
     {
@@ -12951,6 +12958,48 @@
       "date": "2026-08-13",
       "type": "Lessons",
       "text": "虫垂の基部とは？⇒根本",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "弁蓋部とは？島の上",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "脳梗塞でADC等信号or上がってたら亜急性期以降かも。。ADC-iso⇒等信号。",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "état criblé（エタ・クリブレ）とは、脳基底核や白質などの血管周囲腔（Virchow-Robin腔）が広範囲に拡大し、脳組織が「ふるい（篩・網目）の目」のように見える状態を指す医学用語",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "摘出腔に血腫を認め、周囲に低吸収域がみられる。術後変化。",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "椎体の減高、椎間板高の減弱、椎間板の減高",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "CEP=慢性好酸球性肺炎",
+      "path": "4.Daily/Daily_DB/2026-08-13.md"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "Lessons",
+      "text": "COPは間質性肺炎！肺胞腔が器質化だけど間質性肺炎。CEPも間質性肺炎に分類されるらしい。肺胞腔内や肺胞腔壁に浸潤。どちらも肺胞充填型らしい。",
       "path": "4.Daily/Daily_DB/2026-08-13.md"
     },
     {
