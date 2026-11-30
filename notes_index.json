@@ -1,8 +1,15 @@
 {
-  "generated": "2026-11-30T08:00:02",
+  "generated": "2026-12-01T00:00:02",
   "vault": "Med",
-  "count": 1831,
+  "count": 1832,
   "notes": [
+    {
+      "title": "2026-11-30",
+      "path": "ChatGPT/Log/2026-11-30.md",
+      "folder": "ChatGPT",
+      "modified": "2026-11-30T18:15:08",
+      "tags": []
+    },
     {
       "title": "胆嚢ポリープ_sdi",
       "path": "2.Disease/ΩDisease_info/胆嚢ポリープ_sdi.md",
