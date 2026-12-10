@@ -1,13 +1,20 @@
 {
-  "generated": "2026-12-09T20:00:02",
+  "generated": "2026-12-10T20:19:45",
   "vault": "Med",
-  "count": 1850,
+  "count": 1851,
   "notes": [
+    {
+      "title": "UAE",
+      "path": "Technics/Angio/UAE.md",
+      "folder": "Technics",
+      "modified": "2026-12-10T20:19:26",
+      "tags": []
+    },
     {
       "title": "直回_徹頭徹尾",
       "path": "ModInfo/直回_徹頭徹尾.md",
       "folder": "ModInfo",
-      "modified": "2026-12-09T20:00:00",
+      "modified": "2026-12-09T20:00:56",
       "tags": []
     },
     {
