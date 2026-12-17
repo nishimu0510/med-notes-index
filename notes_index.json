@@ -1,8 +1,22 @@
 {
-  "generated": "2026-12-14T20:03:17",
+  "generated": "2026-12-17T10:00:42",
   "vault": "Med",
-  "count": 1855,
+  "count": 1857,
   "notes": [
+    {
+      "title": "2026-12-15",
+      "path": "ChatGPT/Log/2026-12-15.md",
+      "folder": "ChatGPT",
+      "modified": "2026-12-17T09:35:33",
+      "tags": []
+    },
+    {
+      "title": "2026-12-17",
+      "path": "ChatGPT/Log/2026-12-17.md",
+      "folder": "ChatGPT",
+      "modified": "2026-12-17T09:35:33",
+      "tags": []
+    },
     {
       "title": "AML",
       "path": "Technics/Angio/AML.md",
