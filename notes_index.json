@@ -1,13 +1,27 @@
 {
-  "generated": "2026-12-23T00:00:03",
+  "generated": "2026-12-23T09:33:10",
   "vault": "Med",
-  "count": 1862,
+  "count": 1861,
   "notes": [
+    {
+      "title": "Untitled",
+      "path": "5.ModMaterial/胸部画像診断の知恵袋/Untitled.md",
+      "folder": "5.ModMaterial",
+      "modified": "2026-12-23T09:32:33",
+      "tags": []
+    },
     {
       "title": "胸部画像診断の知恵袋_孤立性結節影",
       "path": "5.ModMaterial/胸部画像診断の知恵袋/胸部画像診断の知恵袋_孤立性結節影.md",
       "folder": "5.ModMaterial",
-      "modified": "2026-12-22T23:46:14",
+      "modified": "2026-12-23T00:25:34",
+      "tags": []
+    },
+    {
+      "title": "Voice 関係整理",
+      "path": "Voice_input/Voice 関係整理.md",
+      "folder": "Voice_input",
+      "modified": "2026-12-23T00:20:22",
       "tags": []
     },
     {
@@ -15,13 +29,6 @@
       "path": "Hotkey/Hotkey, Shortcut.md",
       "folder": "Hotkey",
       "modified": "2026-12-22T23:15:08",
-      "tags": []
-    },
-    {
-      "title": "Voice 関係整理",
-      "path": "Voice_input/Voice 関係整理.md",
-      "folder": "Voice_input",
-      "modified": "2026-12-22T23:04:47",
       "tags": []
     },
     {
@@ -3816,13 +3823,6 @@
       "tags": []
     },
     {
-      "title": "Lecture 2cl",
-      "path": "Template/Lecture 2cl.md",
-      "folder": "Template",
-      "modified": "2026-05-17T16:29:16",
-      "tags": []
-    },
-    {
       "title": "内膜症性嚢胞_sdi",
       "path": "2.Disease/ΩDisease_info/内膜症性嚢胞_sdi.md",
       "folder": "2.Disease",
@@ -7049,13 +7049,6 @@
       "path": "5.ModMaterial/JCR/2023 JCR/頭頸部_01解剖_JCR_2023.md",
       "folder": "5.ModMaterial",
       "modified": "2025-12-30T18:31:23",
-      "tags": []
-    },
-    {
-      "title": "Lecture",
-      "path": "Template/Lecture.md",
-      "folder": "Template",
-      "modified": "2025-12-30T17:10:28",
       "tags": []
     },
     {
