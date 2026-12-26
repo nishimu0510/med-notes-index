@@ -1,20 +1,36 @@
 {
-  "generated": "2026-12-26T15:03:42",
+  "generated": "2026-12-26T16:00:01",
   "vault": "Med",
-  "count": 1872,
+  "count": 1873,
   "notes": [
     {
-      "title": "胸膜・胸腔病変_JDI202302",
-      "path": "5.ModMaterial/JDI/JDI 202302 胸膜/胸膜・胸腔病変_JDI202302.md",
-      "folder": "5.ModMaterial",
-      "modified": "2026-12-26T14:57:43",
+      "title": "CDJ、ヤコブ",
+      "path": "2.Disease/ΩDisease_info/CDJ、ヤコブ.md",
+      "folder": "2.Disease",
+      "modified": "2026-12-26T15:46:04",
       "tags": []
     },
     {
       "title": "2026-08-14",
       "path": "4.Daily/Daily_DB/2026-08-14.md",
       "folder": "4.Daily",
-      "modified": "2026-12-26T13:45:53",
+      "modified": "2026-12-26T15:25:12",
+      "tags": []
+    },
+    {
+      "title": "脳転移のCT所見と被膜",
+      "path": "Clippings/脳転移のCT所見と被膜.md",
+      "folder": "Clippings",
+      "modified": "2026-12-26T15:23:53",
+      "tags": [
+        "clippings"
+      ]
+    },
+    {
+      "title": "胸膜・胸腔病変_JDI202302",
+      "path": "5.ModMaterial/JDI/JDI 202302 胸膜/胸膜・胸腔病変_JDI202302.md",
+      "folder": "5.ModMaterial",
+      "modified": "2026-12-26T15:20:45",
       "tags": []
     },
     {
@@ -2053,15 +2069,8 @@
       "tags": []
     },
     {
-      "title": "CDJ、ヤコブ",
-      "path": "ModInfo/CDJ、ヤコブ.md",
-      "folder": "ModInfo",
-      "modified": "2026-08-16T17:49:27",
-      "tags": []
-    },
-    {
-      "title": "DWI",
-      "path": "3.Reading/1.General/MRI/General/DWI.md",
+      "title": "DWI高信号_画像診断をわかりやすく",
+      "path": "3.Reading/1.General/MRI/General/DWI高信号_画像診断をわかりやすく.md",
       "folder": "3.Reading",
       "modified": "2026-08-16T17:39:46",
       "tags": []
