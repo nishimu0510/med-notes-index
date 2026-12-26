@@ -1,8 +1,101 @@
 {
-  "generated": "2026-12-26T09:27:14",
+  "generated": "2026-12-26T15:03:42",
   "vault": "Med",
-  "count": 1864,
+  "count": 1872,
   "notes": [
+    {
+      "title": "胸膜・胸腔病変_JDI202302",
+      "path": "5.ModMaterial/JDI/JDI 202302 胸膜/胸膜・胸腔病変_JDI202302.md",
+      "folder": "5.ModMaterial",
+      "modified": "2026-12-26T14:57:43",
+      "tags": []
+    },
+    {
+      "title": "2026-08-14",
+      "path": "4.Daily/Daily_DB/2026-08-14.md",
+      "folder": "4.Daily",
+      "modified": "2026-12-26T13:45:53",
+      "tags": []
+    },
+    {
+      "title": "膵SCN",
+      "path": "ModInfo/膵SCN.md",
+      "folder": "ModInfo",
+      "modified": "2026-12-26T13:42:05",
+      "tags": []
+    },
+    {
+      "title": "4.腹部の疾患",
+      "path": "2.Disease/MoC_note/4.腹部の疾患.md",
+      "folder": "2.Disease",
+      "modified": "2026-12-26T13:19:53",
+      "tags": []
+    },
+    {
+      "title": "胆管炎",
+      "path": "2.Disease/ΩDisease_info/胆管炎.md",
+      "folder": "2.Disease",
+      "modified": "2026-12-26T13:10:16",
+      "tags": []
+    },
+    {
+      "title": "急性胆管炎_sdi",
+      "path": "2.Disease/ΩDisease_info/急性胆管炎_sdi.md",
+      "folder": "2.Disease",
+      "modified": "2026-12-26T13:07:25",
+      "tags": []
+    },
+    {
+      "title": "Case37_HP_navi",
+      "path": "5.ModMaterial/Navigating/CTchest/Case37_HP_navi.md",
+      "folder": "5.ModMaterial",
+      "modified": "2026-12-26T12:21:15",
+      "tags": [
+        "navigating"
+      ]
+    },
+    {
+      "title": "びまん性膀胱壁肥厚の原因と鑑別 前立腺肥大・膀胱炎・腫瘍_sdi",
+      "path": "ModInfo/びまん性膀胱壁肥厚の原因と鑑別 前立腺肥大・膀胱炎・腫瘍_sdi.md",
+      "folder": "ModInfo",
+      "modified": "2026-12-26T11:58:14",
+      "tags": []
+    },
+    {
+      "title": "5.骨盤部の疾患",
+      "path": "2.Disease/MoC_note/5.骨盤部の疾患.md",
+      "folder": "2.Disease",
+      "modified": "2026-12-26T11:45:52",
+      "tags": []
+    },
+    {
+      "title": "歯突起骨折と紛らわしい_sdi",
+      "path": "ModInfo/歯突起骨折と紛らわしい_sdi.md",
+      "folder": "ModInfo",
+      "modified": "2026-12-26T11:22:39",
+      "tags": []
+    },
+    {
+      "title": "6.骨軟部の疾患",
+      "path": "2.Disease/MoC_note/6.骨軟部の疾患.md",
+      "folder": "2.Disease",
+      "modified": "2026-12-26T11:05:25",
+      "tags": []
+    },
+    {
+      "title": "Case10_high_navi",
+      "path": "5.ModMaterial/Navigating/prostate/Case10_high_navi.md",
+      "folder": "5.ModMaterial",
+      "modified": "2026-12-26T10:54:35",
+      "tags": []
+    },
+    {
+      "title": "Case9_high_navi",
+      "path": "5.ModMaterial/Navigating/prostate/Case9_high_navi.md",
+      "folder": "5.ModMaterial",
+      "modified": "2026-12-26T09:45:19",
+      "tags": []
+    },
     {
       "title": "Case0",
       "path": "5.ModMaterial/Navigating/prostate/Case0.md",
@@ -636,13 +729,6 @@
       "tags": []
     },
     {
-      "title": "4.腹部の疾患",
-      "path": "2.Disease/MoC_note/4.腹部の疾患.md",
-      "folder": "2.Disease",
-      "modified": "2026-11-04T17:02:06",
-      "tags": []
-    },
-    {
       "title": "2026-11-02",
       "path": "ChatGPT/Log/2026-11-02.md",
       "folder": "ChatGPT",
@@ -1002,13 +1088,6 @@
       "tags": []
     },
     {
-      "title": "胆管炎",
-      "path": "ModInfo/胆管炎.md",
-      "folder": "ModInfo",
-      "modified": "2026-10-09T22:36:46",
-      "tags": []
-    },
-    {
       "title": "2026-07-17",
       "path": "4.Daily/Daily_DB/2026-07-17.md",
       "folder": "4.Daily",
@@ -1062,13 +1141,6 @@
       "path": "ModInfo/大腿骨転子部骨折の画像所見と頸部骨折との違い_sdi.md",
       "folder": "ModInfo",
       "modified": "2026-10-09T13:48:53",
-      "tags": []
-    },
-    {
-      "title": "6.骨軟部の疾患",
-      "path": "2.Disease/MoC_note/6.骨軟部の疾患.md",
-      "folder": "2.Disease",
-      "modified": "2026-10-09T13:40:55",
       "tags": []
     },
     {
@@ -1860,15 +1932,6 @@
       "tags": []
     },
     {
-      "title": "Case37_HP_navi",
-      "path": "5.ModMaterial/Navigating/CTchest/Case37_HP_navi.md",
-      "folder": "5.ModMaterial",
-      "modified": "2026-08-23T11:21:55",
-      "tags": [
-        "navigating"
-      ]
-    },
-    {
       "title": "head cheese sign_sdi",
       "path": "3.Reading/3.Reading_info/head cheese sign_sdi.md",
       "folder": "3.Reading",
@@ -2226,13 +2289,6 @@
       "path": "ModInfo/卵巣嚢腫.md",
       "folder": "ModInfo",
       "modified": "2026-08-10T00:04:00",
-      "tags": []
-    },
-    {
-      "title": "5.骨盤部の疾患",
-      "path": "2.Disease/MoC_note/5.骨盤部の疾患.md",
-      "folder": "2.Disease",
-      "modified": "2026-08-09T23:44:12",
       "tags": []
     },
     {
@@ -13143,6 +13199,54 @@
     }
   ],
   "lessons_cautions": [
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "歯突起骨折pitfall→歯突起起骨、小骨と副骨の違い→小骨（ossicle）は広義の用語で、その一部が副骨（accessory ossicle）",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "みぎbt snb後とは右乳房全切除術 breast totall ＋センチネルリンパ節生検後の意味",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "肺癌とか肺炎とか無気肺の吸収値は？→どっちも30HUくらい。",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "前立腺壁肥厚..排尿後変化？",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "PF-ILD→PPF（progressive pulmonary fibrosis）",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "急性胆管炎→胆管壁肥厚みよう。",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "SCN⇒多血、蜂の巣状",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "Lessons",
+      "text": "胸膜のmimic",
+      "path": "4.Daily/Daily_DB/2026-08-14.md"
+    },
     {
       "date": "2026-08-13",
       "type": "Lessons",
