@@ -1,8 +1,15 @@
 {
-  "generated": "2027-01-02T20:00:02",
+  "generated": "2027-01-03T00:04:00",
   "vault": "Med",
   "count": 1882,
   "notes": [
+    {
+      "title": "Hotkey, Shortcut",
+      "path": "Hotkey/Hotkey, Shortcut.md",
+      "folder": "Hotkey",
+      "modified": "2027-01-02T20:16:35",
+      "tags": []
+    },
     {
       "title": "2027-01-02",
       "path": "ChatGPT/Log/2027-01-02.md",
@@ -15,13 +22,6 @@
       "path": "5.ModMaterial/JCR/2023 JCR/02神経_01解剖_JCR_2023.md",
       "folder": "5.ModMaterial",
       "modified": "2027-01-02T09:48:35",
-      "tags": []
-    },
-    {
-      "title": "Hotkey, Shortcut",
-      "path": "Hotkey/Hotkey, Shortcut.md",
-      "folder": "Hotkey",
-      "modified": "2026-12-29T03:41:36",
       "tags": []
     },
     {
